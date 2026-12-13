@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>김천노인요양원</title>
+    <meta name="description" content="경상북도 김천시 대항면에 위치한 김천노인요양원입니다.">
+    <style>
+        :root{--main:#2f6f5e;--main-light:#e8f2ef;--text:#222;--sub:#666;--bg:#fff;--line:#e5e5e5}
+        *{box-sizing:border-box;margin:0;padding:0}
+        body{font-family:"Pretendard","Malgun Gothic",sans-serif;color:var(--text);line-height:1.7;background:var(--bg)}
+        a{color:inherit;text-decoration:none}
+        .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+        header{position:sticky;top:0;background:#fff;border-bottom:1px solid var(--line);z-index:10}
+        header .wrap{display:flex;justify-content:space-between;align-items:center;height:64px}
+        .logo{font-weight:700;font-size:18px;color:var(--main)}
+        nav a{margin-left:28px;font-size:15px;color:var(--sub)}
+        nav a:hover{color:var(--main)}
+        .hero{background:linear-gradient(135deg,var(--main),#5a9a88);color:#fff;padding:120px 0 110px;text-align:center}
+        .hero h1{font-size:44px;font-weight:700;margin-bottom:16px}
+        .hero p{font-size:18px;opacity:.92}
+        .btn{display:inline-block;margin-top:36px;padding:14px 32px;border-radius:30px;background:#fff;color:var(--main);font-weight:600}
+        section{padding:96px 0}
+        section.alt{background:#f7f9f8}
+        h2{font-size:32px;font-weight:700;text-align:center;margin-bottom:12px}
+        .lead{text-align:center;color:var(--sub);margin-bottom:56px}
+        .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px}
+        .card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:32px 28px}
+        .card h3{font-size:20px;margin-bottom:10px;color:var(--main)}
+        .card p,.card li{font-size:15px;color:var(--sub)}
+        .card ul{list-style:none}
+        .card li{padding:4px 0}
+        .stat{text-align:center}
+        .stat b{display:block;font-size:36px;color:var(--main)}
+        .stat span{color:var(--sub);font-size:15px}
+        .info{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+        .info dl{display:grid;grid-template-columns:90px 1fr;row-gap:14px;font-size:16px}
+        .info dt{color:var(--sub)}
+        .map-box{background:var(--main-light);border-radius:16px;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:40px;text-align:center}
+        .map-box a{margin-top:20px;padding:12px 26px;border-radius:24px;background:var(--main);color:#fff;font-weight:600}
+        .contact{text-align:center}
+        .contact .tel{font-size:36px;font-weight:700;color:var(--main);margin:12px 0;display:inline-block}
+        .contact p{color:var(--sub)}
+        footer{background:#222;color:#bbb;padding:40px 0;font-size:14px;text-align:center}
+        footer b{color:#fff}
+        @media (max-width:760px){
+              nav a{margin-left:14px;font-size:14px}
+              .hero h1{font-size:30px}
+              .hero{padding:90px 0 80px}
+              h2{font-size:26px}
+              section{padding:70px 0}
+              .info{grid-template-columns:1fr}
+        }
+      </style>
+  </head>
+  <body>
+
+    <header>
+        <div class="wrap">
+              <a href="#top" class="logo">김천노인요양원</a>
+                  <nav>
+                          <a href="#about">시설소개</a>
+                                <a href="#program">프로그램</a>
+                                      <a href="#location">오시는 길</a>
+                                            <a href="#contact">문의</a>
+                  </nav>
+        </div>
+    </header>
+
+    <div id="top"></div>
+    <section class="hero">
+        <div class="wrap">
+              <h1>어르신의 하루가<br>따뜻하게 머무는 곳</h1>
+                  <p>김천노인요양원은 어르신이 편안하고 존중받으며 지내실 수 있도록 정성을 다하겠습니다.</p>
+                      <a href="#contact" class="btn">상담 문의하기</a>
+        </div>
+    </section>
+
+    <section id="about">
+        <div class="wrap">
+              <h2>시설 소개</h2>
+                  <p class="lead">어르신의 건강과 일상을 함께 돌보는 요양시설입니다.</p>
+                      <div class="grid">
+                              <div class="card stat"><b>37명</b><span>정원</span></div>
+                                    <div class="card stat"><b>2008</b><span>설립연도 (2008.06.13)</span></div>
+                                          <div class="card stat"><b>B등급</b><span>2025 건강보험공단 평가 (87.1점)</span></div>
+                                                <div class="card stat"><b>11명</b><span>요양보호사</span></div>
+                      </div>
+        </div>
+    </section>
+
+    <section id="program" class="alt">
+        <div class="wrap">
+              <h2>프로그램</h2>
+                  <p class="lead">어르신의 인지와 신체 기능을 생각한 다양한 활동을 운영합니다.</p>
+                      <div class="grid">
+                              <div class="card">
+                                        <h3>인지기능 향상</h3>
+                                                <ul>
+                                                            <li>웃음치료</li><li>공예요법</li><li>색칠하기</li><li>요리활동</li>
+                                                                      <li>종이접기</li><li>다른 그림 찾기</li><li>카프라 쌓기</li>
+                                                </ul>
+                              </div>
+                                    <div class="card">
+                                              <h3>운동 보조</h3>
+                                                      <ul>
+                                                                  <li>건강체조</li><li>공던지기</li><li>풍선 배구</li>
+                                                      </ul>
+                                    </div>
+                                          <div class="card">
+                                                    <h3>여가 · 문화</h3>
+                                                            <ul>
+                                                                        <li>음악감상</li><li>풍물놀이</li><li>청기백기</li>
+                                                                                  <li>생신잔치</li><li>금요예배</li>
+                                                            </ul>
+                                          </div>
+                      </div>
+        </div>
+    </section>
+
+    <section id="location">
+        <div class="wrap">
+              <h2>오시는 길</h2>
+                  <p class="lead">경상북도 김천시 대항면 황악로 1530-9</p>
+                      <div class="info">
+                              <dl>
+                                        <dt>대중교통</dt>
+                                                <dd>버스 11, 111번 직지빌라 하차 (직지빌라 옆)</dd>
+                                                        <dt>자가용</dt>
+                                                                <dd>직지사 방면 직지 주차장에서 유턴, 시내 방면으로 500m 우측</dd>
+                                                                        <dt>주차</dt>
+                                                                                <dd>요양원 내 주차장 이용<br>직지사 주차장 이용 시 도보 약 10분</dd>
+                              </dl>
+                                    <div class="map-box">
+                                              <p>지도에서 위치를 확인하실 수 있습니다.</p>
+                                                      <a href="https://map.kakao.com/link/search/경상북도 김천시 대항면 황악로 1530-9" target="_blank" rel="noopener">카카오맵 보기</a>
+                                    </div>
+                      </div>
+        </div>
+    </section>
+
+    <section id="contact" class="alt contact">
+        <div class="wrap">
+              <h2>문의하기</h2>
+                  <p class="lead">입소 상담 및 시설 문의는 편하게 연락 주세요.</p>
+                      <a class="tel" href="tel:054-436-6225">054-436-6225</a>
+                          <p>이메일 : silver436@hanmail.net</p>
+                              <p style="margin-top:12px">블로그 : <a href="https://blog.naver.com/gimcheon_noin" target="_blank" rel="noopener" style="color:var(--main);font-weight:600">blog.naver.com/gimcheon_noin</a></p>
+        </div>
+    </section>
+
+    <footer>
+        <div class="wrap">
+              <p><b>김천노인요양원</b></p>
+                  <p>경상북도 김천시 대항면 황악로 1530-9 | TEL 054-436-6225</p>
+                      <p style="margin-top:12px">© 2026 김천노인요양원. All rights reserved.</p>
+        </div>
+    </footer>
+
+  </body>
+</html>
